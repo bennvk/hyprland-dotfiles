@@ -1,0 +1,125 @@
+{
+  "name": "Mono",
+  "created_at": "2026-11-30T21:22:08.612409174Z",
+  "updated_at": "2026-11-30T21:22:08.613239699Z",
+  "outputs": [
+    {
+      "key": "boe|0x0b9f",
+      "match_key": "boe|0x0b9f",
+      "name": "eDP-1",
+      "description": "BOE 0x0B9F",
+      "make": "BOE",
+      "model": "0x0B9F",
+      "enabled": true,
+      "mode": "1920x1080@144.00Hz",
+      "width": 1920,
+      "height": 1080,
+      "refresh": 144,
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "transform": 0,
+      "bitdepth": 8,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    },
+    {
+      "key": "aoc|27g15n|ah15434z00862",
+      "match_key": "aoc|27g15n|ah15434z00862",
+      "name": "DP-1",
+      "description": "AOC 27G15N AH15434Z00862",
+      "make": "AOC",
+      "model": "27G15N",
+      "serial": "AH15434Z00862",
+      "enabled": false,
+      "mode": "1920x1080@180.00Hz",
+      "width": 1920,
+      "height": 1080,
+      "refresh": 180,
+      "x": 2560,
+      "y": 200,
+      "scale": 1,
+      "transform": 0,
+      "bitdepth": 10,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0
+    },
+    {
+      "key": "lenovo group limited|legion 27q-10|una44420",
+      "match_key": "lenovo group limited|legion 27q-10|una44420",
+      "name": "HDMI-A-1",
+      "description": "Lenovo Group Limited Legion 27Q-10 UNA44420",
+      "make": "Lenovo Group Limited",
+      "model": "Legion 27Q-10",
+      "serial": "UNA44420",
+      "enabled": false,
+      "mode": "2560x1440@144.00Hz",
+      "width": 2560,
+      "height": 1440,
+      "refresh": 144,
+      "x": 0,
+      "y": 100,
+      "scale": 1,
+      "transform": 0,
+      "bitdepth": 10,
+      "cm": "srgb",
+      "sdr_brightness": 1,
+      "sdr_saturation": 1,
+      "sdr_min_luminance": 0.2,
+      "sdr_max_luminance": 80,
+      "min_luminance": 0,
+      "sdr_eotf": "default"
+    }
+  ],
+  "workspaces": {
+    "enabled": true,
+    "strategy": "manual",
+    "max_workspaces": 5,
+    "group_size": 3,
+    "monitor_order": [
+      "lenovo group limited|legion 27q-10|una44420",
+      "aoc|27g15n|ah15434z00862",
+      "boe|0x0b9f"
+    ],
+    "rules": [
+      {
+        "workspace": "1",
+        "output_key": "boe|0x0b9f",
+        "output_name": "eDP-1",
+        "default": true,
+        "persistent": true
+      },
+      {
+        "workspace": "2",
+        "output_key": "boe|0x0b9f",
+        "output_name": "eDP-1",
+        "persistent": true
+      },
+      {
+        "workspace": "3",
+        "output_key": "boe|0x0b9f",
+        "output_name": "eDP-1",
+        "persistent": true
+      },
+      {
+        "workspace": "4",
+        "output_key": "boe|0x0b9f",
+        "output_name": "eDP-1"
+      },
+      {
+        "workspace": "5",
+        "output_key": "boe|0x0b9f",
+        "output_name": "eDP-1"
+      }
+    ]
+  },
+  "exec": ""
+}

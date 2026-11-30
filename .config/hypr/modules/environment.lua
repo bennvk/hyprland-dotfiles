@@ -31,3 +31,5 @@ hl.env("XDG_SESSION_TYPE", "wayland")
 hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 
 hl.env("SSH_AUTH_SOCK", "/home/benn/.bitwarden-ssh-agent.sock")
+
+hl.env("HYPRMONCFG_MONITORS_CONF", "/home/benn/.config/hypr/modules/monitors.lua")

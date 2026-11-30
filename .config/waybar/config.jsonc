@@ -41,7 +41,7 @@
 
 "hyprland/workspaces": {
     "tooltip": false,
-    "all-outputs": false
+    "all-outputs": false,
 },
 
 "custom/musicplayer": {
