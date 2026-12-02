@@ -15,6 +15,10 @@ hl.config {
         accel_profile = "flat",
     },
 
+    cursor = {
+        no_hardware_cursors = 0,
+    },
+
     device = {
         {
             name = "glorious-model-o-wireless",
