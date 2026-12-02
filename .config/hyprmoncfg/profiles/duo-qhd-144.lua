@@ -16,7 +16,6 @@ hl.monitor({
   position = "2560x200",
   scale = 1,
   vrr = 0,
-  bitdepth = 10,
   sdr_min_luminance = 0.2,
   sdr_max_luminance = 80,
 })
@@ -37,7 +36,6 @@ hl.monitor({
   position = "0x0",
   scale = 1,
   vrr = 0,
-  bitdepth = 10,
   sdr_min_luminance = 0.2,
   sdr_max_luminance = 80,
 })
