@@ -8,6 +8,12 @@
 
 -- Windows 
 
+hl.window_rule({
+  name = "suppress-maximize",
+  match = { class = ".*" },
+  suppress_event = "maximize",
+})
+
 hl.window_rule({ 
   match = { class = "galculator" }, 
   float = true, 
@@ -27,9 +33,10 @@ hl.window_rule({
   center = true
 })
 
-hl.window_rule({ 
-  match = { class = "localsend" }, 
-  float = true, 
-  size = {1250, 800},
-  center = true
+hl.window_rule({
+  name = "ente-auth",
+  match = { class = "io.ente.auth" },
+  float = true,
+  size = {450, 800},
+  move = { "monitor_w - window_w - 15", "(monitor_h - window_h) / 2" },
 })
