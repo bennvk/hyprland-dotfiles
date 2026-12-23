@@ -62,9 +62,9 @@ echo "=== Copie des fichiers de configurations ==="
 
 configs=(
   fastfetch fontconfig hypr
-  hyprlock kitty mako nvim
+  hyprlock hyprmoncfg kitty  
   rofi starship VSCodium wal
-  waybar yazi
+  waybar yazi mako nvim
 )
 
 for cfg in "${configs[@]}"; do
