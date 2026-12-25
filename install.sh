@@ -19,7 +19,7 @@ echo "=== Installation des paquets pacman ==="
 pacman_pkgs=(
   hyprland awww firefox rofi
   kitty zsh zsh-completions
-  hyprlock papirus-icon-theme
+  hyprlock hypridle papirus-icon-theme
   starship fastfetch udisks2
   neovim mako yazi resvg galculator
   grim slurp wl-clipboard cliphist
