@@ -13,17 +13,7 @@ end
 hl.monitor({
   output = "desc:AOC 27G15N AH15434Z00862",
   mode = "1920x1080@180.00",
-  position = "1920x0",
-  scale = 1,
-  vrr = 0,
-  sdr_min_luminance = 0.2,
-  sdr_max_luminance = 80,
-})
-
-hl.monitor({
-  output = "desc:BOE 0x0B9F",
-  mode = "1920x1080@144.00",
-  position = "3940x0",
+  position = "0x238",
   scale = 1,
   vrr = 0,
   sdr_min_luminance = 0.2,
@@ -32,12 +22,18 @@ hl.monitor({
 
 hl.monitor({
   output = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420",
-  mode = "1920x1080@240.00",
-  position = "0x0",
+  mode = "2560x1440@240.00",
+  position = "1920x0",
   scale = 1,
   vrr = 0,
+  bitdepth = 10,
   sdr_min_luminance = 0.2,
   sdr_max_luminance = 80,
+})
+
+hl.monitor({
+  output = "desc:BOE 0x0B9F",
+  disabled = true,
 })
 
 -- hyprmoncfg owns the global workspace plan. Omarchy's monitor-local
@@ -50,7 +46,7 @@ if type(o) == "table" and type(o.workspaces) == "table" and type(o.workspaces.re
 
   -- The plan's persistent workspaces. Hyprland keeps one on the monitor its
   -- rule names and moves it back after a move (#123).
-  local persistent = { ["1"] = true, ["4"] = true }
+  local persistent = { ["1"] = true, ["2"] = true, ["3"] = true, ["4"] = true, ["5"] = true, ["6"] = true }
 
   local function action(expression, fn)
     o.bind_expressions[fn] = expression
@@ -107,12 +103,12 @@ if type(o) == "table" and type(o.workspaces) == "table" and type(o.workspaces.re
   end
 end
 
-hl.workspace_rule({ workspace = "1", monitor = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420", default = true, persistent = true })
-hl.workspace_rule({ workspace = "2", monitor = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420" })
-hl.workspace_rule({ workspace = "3", monitor = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420" })
-hl.workspace_rule({ workspace = "4", monitor = "desc:AOC 27G15N AH15434Z00862", default = true, persistent = true })
-hl.workspace_rule({ workspace = "5", monitor = "desc:AOC 27G15N AH15434Z00862" })
-hl.workspace_rule({ workspace = "6", monitor = "desc:AOC 27G15N AH15434Z00862" })
+hl.workspace_rule({ workspace = "1", monitor = "desc:AOC 27G15N AH15434Z00862", default = true, persistent = true })
+hl.workspace_rule({ workspace = "2", monitor = "desc:AOC 27G15N AH15434Z00862", persistent = true })
+hl.workspace_rule({ workspace = "3", monitor = "desc:AOC 27G15N AH15434Z00862", persistent = true })
+hl.workspace_rule({ workspace = "4", monitor = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420", default = true, persistent = true })
+hl.workspace_rule({ workspace = "5", monitor = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420", persistent = true })
+hl.workspace_rule({ workspace = "6", monitor = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420", persistent = true })
 
 -- Omarchy leaves GDK_SCALE to this file.
 if type(o) == "table" then
@@ -132,5 +128,3 @@ do
     file:close()
   end
 end
-
-hl.config({ input = { touchdevice = { transform = 0 }, tablet = { transform = 0 } } })

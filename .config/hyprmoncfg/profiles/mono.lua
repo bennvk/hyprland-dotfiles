@@ -13,21 +13,11 @@ end
 hl.monitor({
   output = "desc:BOE 0x0B9F",
   mode = "1920x1080@144.00",
-  position = "0x0",
+  position = "-1x-1",
   scale = 1,
   vrr = 0,
   sdr_min_luminance = 0.2,
   sdr_max_luminance = 80,
-})
-
-hl.monitor({
-  output = "desc:AOC 27G15N AH15434Z00862",
-  disabled = true,
-})
-
-hl.monitor({
-  output = "desc:Lenovo Group Limited Legion 27Q-10 UNA44420",
-  disabled = true,
 })
 
 -- hyprmoncfg owns the global workspace plan. Omarchy's monitor-local
@@ -100,8 +90,6 @@ end
 hl.workspace_rule({ workspace = "1", monitor = "desc:BOE 0x0B9F", default = true, persistent = true })
 hl.workspace_rule({ workspace = "2", monitor = "desc:BOE 0x0B9F", persistent = true })
 hl.workspace_rule({ workspace = "3", monitor = "desc:BOE 0x0B9F", persistent = true })
-hl.workspace_rule({ workspace = "4", monitor = "desc:BOE 0x0B9F" })
-hl.workspace_rule({ workspace = "5", monitor = "desc:BOE 0x0B9F" })
 
 -- Omarchy leaves GDK_SCALE to this file.
 if type(o) == "table" then
