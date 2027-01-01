@@ -63,6 +63,7 @@ rules = [
 	{ url = "*.tar", fg = "#ffaf00" },
 	{ url = "*.gz", fg = "#ffaf00" },
 	{ url = "*.zip", fg = "#ffaf00" },
+  { url = "*.pkg.tar.zst", fg = "#1793D1"},
 	{ url = "*.sh", fg = "#4caf50" },
 	{ url = "*.py", fg = "#3a6c95" },
 	{ url = "*.js", fg = "#F7DF1E" },
@@ -75,6 +76,10 @@ rules = [
 [icon]
 prepend_conds = [
 	{ if = "dir", text = "", fg = "#00AEFF" },
+]
+
+prepend_globs = [
+	{ url = "*.pkg.tar.zst", text = "󰣇", fg = "#1793D1" },
 ]
 
 dirs = [
